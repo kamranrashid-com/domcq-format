@@ -1,0 +1,307 @@
+{
+  "format": "domcq/1",
+  "exam": "frm-p2",
+  "set": "FRM Exam Part II practice – Integrated Risk Applications 2027",
+  "questions": [
+    {
+      "stem": "A risk analyst uses historical simulation to estimate the one-day 98% expected shortfall of a trading portfolio based on 250 equally weighted historical observations. The five largest daily losses are USD 3.5 million, USD 4.1 million, USD 5.0 million, USD 5.8 million, and USD 7.1 million. The estimated one-day 98% expected shortfall is closest to:",
+      "options": [
+        "USD 4.54 million",
+        "USD 5.10 million",
+        "USD 5.50 million",
+        "USD 5.92 million"
+      ],
+      "answer": "B",
+      "explanation": "Expected shortfall measures the average loss in the specified tail of the loss distribution. At a 98% confidence level, the relevant tail contains the worst 2% of 250 observations, or five observations. Their average is USD 25.5 million divided by 5, which equals USD 5.10 million.",
+      "topic": "Market Risk Measurement and Management",
+      "subtopic": "VaR and other risk measures",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: VaR and expected shortfall; historical simulation"
+    },
+    {
+      "stem": "A risk manager compares a bivariate Gaussian copula with a bivariate Student's t-copula with finite degrees of freedom. Both copulas have the same correlation parameter of 0.60. Which of the following statements regarding their tail dependence is correct?",
+      "options": [
+        "Both copulas exhibit positive upper and lower tail dependence.",
+        "The Gaussian copula exhibits stronger lower tail dependence.",
+        "Both copulas exhibit zero upper and lower tail dependence.",
+        "The Student's t-copula exhibits positive upper and lower tail dependence."
+      ],
+      "answer": "D",
+      "explanation": "A Student's t-copula with finite degrees of freedom captures the tendency for extreme outcomes to occur jointly in both tails. A Gaussian copula with a correlation parameter strictly between minus one and one has zero asymptotic tail dependence, even when the correlation parameter is positive.",
+      "topic": "Market Risk Measurement and Management",
+      "subtopic": "Modeling dependence: correlations and copulas",
+      "difficulty": "easy",
+      "source": "GARP FRM Part II 2027: Copulas and tail dependence"
+    },
+    {
+      "stem": "An interest rate risk analyst models the short-term interest rate using the Vasicek model, dr = a(b - r)dt + sigma dW. The current short rate is 1.0%, the long-run mean is 4.0%, the mean-reversion parameter is 0.50 per year, and the annual volatility parameter is 2.0%. Assuming constant model parameters, which of the following is closest to the conditional mean and standard deviation of the short rate two years from today?",
+      "options": [
+        "Mean of 2.90% and standard deviation of 1.86%",
+        "Mean of 2.90% and standard deviation of 2.83%",
+        "Mean of 4.00% and standard deviation of 1.86%",
+        "Mean of 4.00% and standard deviation of 2.83%"
+      ],
+      "answer": "A",
+      "explanation": "The conditional mean is b + (r - b)exp(-at), which equals 4% + (1% - 4%)exp(-1), or approximately 2.90%. The conditional standard deviation is sigma multiplied by the square root of [1 - exp(-2at)]/(2a), which equals approximately 1.86%. Mean reversion limits the growth of uncertainty over longer horizons.",
+      "topic": "Market Risk Measurement and Management",
+      "subtopic": "Term structure models of interest rates",
+      "difficulty": "hard",
+      "source": "GARP FRM Part II 2027: The Vasicek model and one-factor short-rate models"
+    },
+    {
+      "stem": "Under the Basel Fundamental Review of the Trading Book internal models approach, a trading desk identifies a risk factor that fails the regulatory risk factor eligibility test and is classified as non-modellable. Which of the following treatments is most appropriate for this risk factor?",
+      "options": [
+        "Calculate capital using the ordinary expected shortfall model without adjustment.",
+        "Exclude the risk factor until sufficient market observations become available.",
+        "Calculate a separate capital requirement using an appropriately calibrated stress scenario.",
+        "Calculate capital exclusively from the trading desk's historical VaR exceptions."
+      ],
+      "answer": "C",
+      "explanation": "Non-modellable risk factors require a separate stress-based capital charge rather than ordinary treatment as modellable risk factors. This approach addresses the uncertainty associated with insufficient qualifying market observations and prevents poorly observed exposures from escaping capital requirements.",
+      "topic": "Market Risk Measurement and Management",
+      "subtopic": "Fundamental Review of the Trading Book (FRTB)",
+      "difficulty": "medium",
+      "source": "Basel Framework MAR31 and MAR33: Risk factor eligibility and non-modellable risk factors"
+    },
+    {
+      "stem": "A commercial bank grants a borrower a USD 25 million revolving credit facility. The borrower has drawn USD 15 million. The bank estimates a credit conversion factor of 60% on the undrawn commitment, a one-year probability of default of 2.5%, and a loss given default of 40%. Assuming these estimates remain constant, the expected credit loss over the next year is closest to:",
+      "options": [
+        "USD 150,000",
+        "USD 180,000",
+        "USD 250,000",
+        "USD 210,000"
+      ],
+      "answer": "D",
+      "explanation": "Exposure at default equals the drawn balance plus the estimated portion of the undrawn commitment that will be drawn before default. The estimated exposure is USD 15 million + 60% of USD 10 million, or USD 21 million. Expected loss is PD multiplied by LGD and EAD, giving USD 210,000.",
+      "topic": "Credit Risk Measurement and Management",
+      "subtopic": "Expected and unexpected loss",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: Credit exposure, credit conversion factors, and expected loss"
+    },
+    {
+      "stem": "A credit portfolio contains two loans, each of which generates a loss of USD 5 million if its borrower defaults during the next year and zero otherwise. Each borrower has a one-year probability of default of 4.0%, and the probability that both borrowers default is 1.2%. Define the 99% loss quantile as the smallest loss level at which the cumulative probability is at least 99%. If economic capital is defined as the 99% loss quantile minus expected loss, the portfolio's economic capital is closest to:",
+      "options": [
+        "USD 4.60 million",
+        "USD 9.60 million",
+        "USD 5.00 million",
+        "USD 10.00 million"
+      ],
+      "answer": "B",
+      "explanation": "The probability of no defaults is 93.2%, the probability of exactly one default is 5.6%, and the probability of two defaults is 1.2%. The cumulative probability at a loss of USD 5 million is therefore only 98.8%, making the 99% loss quantile USD 10 million. Expected loss is 2 multiplied by 4% multiplied by USD 5 million, or USD 0.4 million, so economic capital is USD 9.6 million.",
+      "topic": "Credit Risk Measurement and Management",
+      "subtopic": "Credit VaR",
+      "difficulty": "hard",
+      "source": "GARP FRM Part II 2027: Portfolio credit loss distributions, Credit VaR, and economic capital"
+    },
+    {
+      "stem": "A bank has three derivative transactions with the same counterparty. From the bank's perspective, their current market values are USD 12 million, negative USD 8 million, and USD 3 million. All transactions are covered by a legally enforceable close-out netting agreement. The bank also holds USD 4 million of eligible cash collateral from the counterparty. Ignoring potential future exposure, collateral haircuts, and settlement costs, the bank's current counterparty credit exposure is:",
+      "options": [
+        "USD 7 million",
+        "USD 11 million",
+        "USD 3 million",
+        "USD 15 million"
+      ],
+      "answer": "C",
+      "explanation": "A legally enforceable netting agreement allows positive and negative market values to offset one another when calculating current credit exposure. The net market value is USD 7 million, and eligible collateral reduces this amount by USD 4 million. The resulting current exposure is USD 3 million.",
+      "topic": "Credit Risk Measurement and Management",
+      "subtopic": "Counterparty risk",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: Counterparty credit exposure, close-out netting, and collateral"
+    },
+    {
+      "stem": "A securitization backed by a USD 100 million loan portfolio consists of a USD 5 million equity tranche, a USD 10 million mezzanine tranche, and a USD 85 million senior tranche. Credit losses are allocated first to the equity tranche, then to the mezzanine tranche, and finally to the senior tranche. If the underlying portfolio incurs USD 9 million in cumulative credit losses, the principal loss allocated to the mezzanine tranche is:",
+      "options": [
+        "USD 4 million",
+        "USD 5 million",
+        "USD 9 million",
+        "USD 10 million"
+      ],
+      "answer": "A",
+      "explanation": "The equity tranche provides first-loss protection and absorbs the initial USD 5 million of credit losses. The remaining USD 4 million is allocated to the mezzanine tranche. The senior tranche remains unaffected because losses have not exhausted the combined equity and mezzanine protection.",
+      "topic": "Credit Risk Measurement and Management",
+      "subtopic": "Structured finance and securitization",
+      "difficulty": "easy",
+      "source": "GARP FRM Part II 2027: Securitization structures, subordination, and tranche loss allocation"
+    },
+    {
+      "stem": "An external criminal impersonates a bank customer and deceives a bank employee into authorizing a fraudulent payment. The bank incurs a financial loss, although its information technology systems function as designed. Under the Basel operational risk event classification framework, the primary loss event is most appropriately classified as:",
+      "options": [
+        "Execution, delivery, and process management",
+        "Business disruption and system failures",
+        "Clients, products, and business practices",
+        "External fraud"
+      ],
+      "answer": "D",
+      "explanation": "External fraud covers losses resulting from fraudulent actions committed by parties outside the institution. Although weaknesses in the bank's verification procedures may have contributed to the loss, the primary loss event arises from deliberate deception by an external party.",
+      "topic": "Operational Risk and Resilience",
+      "subtopic": "Identification, classification, and reporting of operational risks",
+      "difficulty": "easy",
+      "source": "Basel operational risk framework: Operational loss event-type classification"
+    },
+    {
+      "stem": "A bank evaluates the performance of a commercial lending division using pretax risk-adjusted return on capital (RAROC). The division generates annual revenue of USD 24 million, incurs operating and funding expenses of USD 7 million, and has annual expected credit losses of USD 5 million. The bank allocates USD 80 million of economic capital to the division. Assuming no other adjustments, the division's pretax RAROC is closest to:",
+      "options": [
+        "15.00%",
+        "21.25%",
+        "23.75%",
+        "30.00%"
+      ],
+      "answer": "A",
+      "explanation": "RAROC measures risk-adjusted earnings relative to the economic capital allocated to support an activity. Pretax risk-adjusted earnings equal USD 24 million minus USD 7 million in expenses and USD 5 million in expected losses, or USD 12 million. Dividing USD 12 million by USD 80 million gives a RAROC of 15%.",
+      "topic": "Operational Risk and Resilience",
+      "subtopic": "Risk-adjusted return on capital (RAROC)",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: Risk-adjusted performance measurement and RAROC"
+    },
+    {
+      "stem": "A bank uses a loss distribution approach to model annual operational losses for a business line. The annual number of loss events follows a Poisson distribution with a mean of 16. Individual loss severities are independent and identically distributed, independent of event frequency, with a mean of USD 80,000 and a standard deviation of USD 60,000. The standard deviation of aggregate annual operational losses is closest to:",
+      "options": [
+        "USD 240,000",
+        "USD 320,000",
+        "USD 400,000",
+        "USD 560,000"
+      ],
+      "answer": "C",
+      "explanation": "For a compound Poisson loss distribution, aggregate loss variance equals lambda multiplied by the sum of severity variance and squared mean severity. The variance is 16 multiplied by [(60,000 squared) + (80,000 squared)], which equals 160 billion USD squared. Taking the square root gives an aggregate annual loss standard deviation of USD 400,000.",
+      "topic": "Operational Risk and Resilience",
+      "subtopic": "Measurement and assessment of operational risks",
+      "difficulty": "hard",
+      "source": "GARP FRM Part II 2027: Loss distribution approach; aggregate frequency-severity models"
+    },
+    {
+      "stem": "A bank's board requests a stress test designed to identify combinations of adverse economic and financial conditions that could make the bank's business model unviable. Rather than specifying an initial macroeconomic scenario, the risk team begins with a predefined failure outcome and works backward to identify scenarios capable of producing that outcome. This approach is best described as:",
+      "options": [
+        "Sensitivity analysis",
+        "Reverse stress testing",
+        "Historical scenario analysis",
+        "Monte Carlo simulation"
+      ],
+      "answer": "B",
+      "explanation": "Reverse stress testing begins with an adverse outcome, such as insolvency or business model failure, and identifies circumstances that could produce it. Unlike conventional scenario-based stress testing, it focuses on uncovering vulnerabilities that might be overlooked when scenarios are selected in advance.",
+      "topic": "Operational Risk and Resilience",
+      "subtopic": "Stress testing banks",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: Bank stress testing and reverse stress testing"
+    },
+    {
+      "stem": "A bank reports USD 75 million in eligible high-quality liquid assets after applying all applicable haircuts and composition limits. Its projected cash outflows over the next 30 calendar days are USD 240 million, and its otherwise eligible projected cash inflows are USD 210 million. Assuming the standard Basel liquidity coverage ratio inflow cap applies without exemptions, the bank's liquidity coverage ratio is closest to:",
+      "options": [
+        "125.0%",
+        "142.9%",
+        "175.0%",
+        "250.0%"
+      ],
+      "answer": "A",
+      "explanation": "Eligible inflows are capped at 75% of projected outflows, giving a maximum recognized inflow of USD 180 million. Net cash outflows are therefore USD 240 million minus USD 180 million, or USD 60 million. The liquidity coverage ratio is USD 75 million divided by USD 60 million, which equals 125%.",
+      "topic": "Liquidity and Treasury Risk Measurement and Management",
+      "subtopic": "Liquidity risk principles and metrics",
+      "difficulty": "medium",
+      "source": "Basel Framework LCR20 and LCR40.77: Liquidity coverage ratio and cash inflow cap"
+    },
+    {
+      "stem": "A bank discovers that its access to unsecured wholesale funding could deteriorate rapidly following a credit rating downgrade. Which of the following actions is most appropriate when developing its contingency funding plan?",
+      "options": [
+        "Assume wholesale funding will remain available at normal market spreads.",
+        "Replace liquidity escalation procedures with annual capital adequacy reviews.",
+        "Establish funding alternatives, activation triggers, and defined management responsibilities.",
+        "Limit contingency funding arrangements to the bank's routine operating forecast."
+      ],
+      "answer": "C",
+      "explanation": "A contingency funding plan identifies credible responses to liquidity stress, including alternative funding sources, escalation triggers, and responsibilities for implementation. It should account for the possibility that ordinary funding markets become unavailable or prohibitively expensive during a crisis.",
+      "topic": "Liquidity and Treasury Risk Measurement and Management",
+      "subtopic": "Contingency funding plan",
+      "difficulty": "easy",
+      "source": "BCBS Principles for Sound Liquidity Risk Management and Supervision: Principle 11"
+    },
+    {
+      "stem": "A bank originates five-year fixed-rate loans through its retail lending division. Its treasury department currently charges the division an internal funding rate based solely on the overnight interbank rate. Which of the following changes to the bank's funds transfer pricing methodology would most appropriately reflect the liquidity cost of originating new five-year loans?",
+      "options": [
+        "Charge the historical average interest rate paid on existing retail deposits.",
+        "Charge a maturity-matched funding rate incorporating a term liquidity premium.",
+        "Charge the prevailing overnight funding rate plus the borrower's credit spread.",
+        "Charge an internal rate based exclusively on the bank's regulatory capital ratio."
+      ],
+      "answer": "B",
+      "explanation": "Maturity-matched funds transfer pricing assigns funding costs to business units based on the characteristics of the assets they originate. Including a term liquidity premium reflects the cost of financing a longer-term asset and reduces incentives to create excessive maturity mismatches. An overnight reference rate alone understates the economic funding cost of a five-year loan.",
+      "topic": "Liquidity and Treasury Risk Measurement and Management",
+      "subtopic": "Funds transfer pricing",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: Maturity-matched funds transfer pricing and liquidity premiums"
+    },
+    {
+      "stem": "A portfolio manager uses a two-factor model to measure the active risk of an equity portfolio relative to its benchmark. The portfolio has exposures of 1.20 to the market factor and negative 0.30 to the value factor. The benchmark has exposures of 0.90 and 0.10 to the same factors, respectively. During a stress scenario, the market factor return is negative 4.0% and the value factor return is positive 3.0%. Assuming zero active specific return and zero differential intercept, the portfolio's active return attributable to these factor shocks is closest to:",
+      "options": [
+        "-1.20%",
+        "-1.80%",
+        "-3.60%",
+        "-2.40%"
+      ],
+      "answer": "D",
+      "explanation": "Active factor exposures are calculated by subtracting benchmark exposures from portfolio exposures, giving 0.30 for the market factor and negative 0.40 for the value factor. Multiplying these exposures by the corresponding factor returns produces contributions of negative 1.20% and negative 1.20%. The total active return attributable to the factor shocks is negative 2.40%.",
+      "topic": "Risk Management and Investment Management",
+      "subtopic": "Factor theory",
+      "difficulty": "medium",
+      "source": "GARP FRM Part II 2027: Multifactor models and active factor exposures"
+    },
+    {
+      "stem": "A portfolio invests 60% of its assets in Fund X and 40% in Fund Y. The annual return volatilities of the two funds are 20% and 10%, respectively, and their return correlation is 0.25. Using the Euler decomposition of portfolio standard deviation, the percentage of total portfolio risk contributed by Fund X is closest to:",
+      "options": [
+        "60.0%",
+        "72.0%",
+        "84.8%",
+        "90.0%"
+      ],
+      "answer": "C",
+      "explanation": "Portfolio variance is 0.60 squared multiplied by 0.20 squared, plus 0.40 squared multiplied by 0.10 squared, plus twice the weighted covariance, giving 0.0184. Fund X's weighted covariance with the portfolio is 0.60 multiplied by [0.60(0.20 squared) + 0.40(0.25)(0.20)(0.10)], giving 0.0156. Dividing 0.0156 by total portfolio variance of 0.0184 gives a percentage risk contribution of approximately 84.8%.",
+      "topic": "Risk Management and Investment Management",
+      "subtopic": "Risk budgeting",
+      "difficulty": "hard",
+      "source": "GARP FRM Part II 2027: Marginal risk, component risk, and Euler risk decomposition"
+    },
+    {
+      "stem": "A hedge fund holds a substantial allocation to illiquid securities whose reported prices are infrequently updated. An investment analyst calculates the fund's Sharpe ratio using its reported monthly returns. Assuming the average reported excess return is unaffected, which of the following effects is most likely to result from the smoothing of reported returns?",
+      "options": [
+        "Overstated volatility and an understated Sharpe ratio",
+        "Overstated volatility and an overstated Sharpe ratio",
+        "Understated volatility and an understated Sharpe ratio",
+        "Understated volatility and an overstated Sharpe ratio"
+      ],
+      "answer": "D",
+      "explanation": "Infrequent pricing and valuation smoothing can distribute economic gains and losses across multiple reporting periods, reducing measured return volatility. When the average excess return remains unchanged, a lower measured standard deviation produces a higher reported Sharpe ratio. Consequently, the fund may appear to offer better risk-adjusted performance than it actually delivers.",
+      "topic": "Risk Management and Investment Management",
+      "subtopic": "Hedge funds and private markets",
+      "difficulty": "easy",
+      "source": "GARP FRM Part II 2027: Hedge fund performance measurement and return smoothing"
+    },
+    {
+      "stem": "Several large financial institutions independently adopt the same third-party artificial intelligence model to support their trading and portfolio management decisions. According to the Financial Stability Board's assessment of artificial intelligence in finance, which of the following is a potential systemic risk arising specifically from the widespread adoption of similar decision-making models?",
+      "options": [
+        "Increased correlation of trading behavior during market stress",
+        "Reduced sensitivity of financial institutions to common market shocks",
+        "Increased diversification of institutions' responses to market information",
+        "Reduced transmission of disturbances across financial markets"
+      ],
+      "answer": "A",
+      "explanation": "Similar AI models may process information and respond to market conditions in comparable ways, potentially generating correlated trading decisions. During periods of stress, simultaneous transactions by multiple institutions can amplify price movements and liquidity pressures, increasing systemic vulnerability.",
+      "topic": "Current Issues in Financial Markets",
+      "subtopic": "Artificial intelligence (AI)",
+      "difficulty": "easy",
+      "source": "FSB, The Financial Stability Implications of Artificial Intelligence, November 2024"
+    },
+    {
+      "stem": "A private credit fund specializes in lending to companies in a narrow industry where its investment team has considerable expertise. According to the BIS analysis of the global drivers of private credit, which of the following best describes the principal economic trade-off associated with this specialization?",
+      "options": [
+        "Lower borrower screening costs accompanied by greater interest rate duration.",
+        "Improved borrower screening and monitoring accompanied by greater sector concentration risk.",
+        "Greater sector diversification accompanied by weaker covenant enforcement.",
+        "Improved secondary-market liquidity accompanied by greater refinancing risk."
+      ],
+      "answer": "B",
+      "explanation": "Industry specialization can improve a private lender's ability to evaluate opaque borrowers, negotiate appropriate loan terms, and monitor creditworthiness. However, concentrating loans within a narrow set of industries increases exposure to common sector-specific downturns. The benefits of specialized expertise must therefore be weighed against reduced portfolio diversification.",
+      "topic": "Current Issues in Financial Markets",
+      "subtopic": "Private credit and non-bank financial intermediation",
+      "difficulty": "medium",
+      "source": "BIS, The Global Drivers of Private Credit, 2025: Specialization and portfolio concentration"
+    }
+  ]
+}
