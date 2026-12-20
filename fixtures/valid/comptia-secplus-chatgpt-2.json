@@ -1,0 +1,307 @@
+{
+  "format": "domcq/1",
+  "exam": "comptia-secplus",
+  "set": "CompTIA Security+ practice – SY0-801 Core Security Concepts and Applications",
+  "questions": [
+    {
+      "stem": "A security administrator configures a system to automatically restore modified configuration files to their approved versions after unauthorized changes are detected. Which of the following control types best describes the restoration process?",
+      "options": [
+        "Detective",
+        "Corrective",
+        "Deterrent",
+        "Directive"
+      ],
+      "answer": "B",
+      "explanation": "A corrective control restores a system to an acceptable state after an unwanted event has occurred. Although detecting unauthorized modifications is a detective function, restoring the approved configuration is a corrective action.",
+      "topic": "General Security Concepts",
+      "subtopic": "Explain security concepts and controls",
+      "difficulty": "easy",
+      "source": "CompTIA Security+ SY0-801, Objective 1.1: Security control types"
+    },
+    {
+      "stem": "An administrator is preparing to upgrade the authentication software used by several critical business applications. Testing has been completed successfully, but an unexpected production issue could prevent employees from accessing these applications. Which of the following should the administrator document to minimize the duration of an outage caused by the upgrade?",
+      "options": [
+        "An application ownership register",
+        "A stakeholder communication matrix",
+        "An acceptable use policy",
+        "A backout plan"
+      ],
+      "answer": "D",
+      "explanation": "A backout plan specifies the actions necessary to return a system to its previous working state if a change fails. Preparing and testing these actions before deployment reduces recovery time and the potential impact on business operations.",
+      "topic": "General Security Concepts",
+      "subtopic": "Given a scenario, demonstrate the impact of change management processes on security",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 1.2: Backout planning"
+    },
+    {
+      "stem": "A web application must determine whether a client's digital certificate has been revoked since it was issued. The application requires an online certificate status query rather than periodically downloading a complete list of revoked certificates. Which of the following should the application use?",
+      "options": [
+        "OCSP",
+        "CRL",
+        "CSR",
+        "SAML"
+      ],
+      "answer": "A",
+      "explanation": "The Online Certificate Status Protocol allows an application to query a responder for the revocation status of an individual certificate. Unlike a certificate revocation list, OCSP does not require downloading the complete list of revoked certificates.",
+      "topic": "General Security Concepts",
+      "subtopic": "Explain the importance of using appropriate cryptographic solutions",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 1.3: Certificates and certificate revocation"
+    },
+    {
+      "stem": "An organization experiences a website defacement shortly after announcing a controversial environmental policy. The individuals responsible publish a statement criticizing the policy and demanding that the organization reverse its decision. Which of the following threat actors is most likely responsible?",
+      "options": [
+        "Organized crime syndicate",
+        "Unintentional insider",
+        "Hacktivist",
+        "Commercial competitor"
+      ],
+      "answer": "C",
+      "explanation": "Hacktivists use cyberattacks to promote ideological, political, or social objectives. The public statement and demand for a policy change indicate an activist motivation rather than financial gain or commercial advantage.",
+      "topic": "Threats, Vulnerabilities, and Attacks",
+      "subtopic": "Describe common threat actors and motivations",
+      "difficulty": "easy",
+      "source": "CompTIA Security+ SY0-801, Objective 2.2: Threat actors and motivations"
+    },
+    {
+      "stem": "A software company discovers that a legitimate application update distributed by one of its trusted vendors contains malicious code. Several employees installed the update through the approved software distribution process. Which of the following best describes the threat vector?",
+      "options": [
+        "Supply chain-based",
+        "External media-based",
+        "Signal-based",
+        "Physical-based"
+      ],
+      "answer": "A",
+      "explanation": "A supply chain attack compromises a trusted product, service, or supplier to gain access to downstream organizations. Established trust in the vendor and its update process can allow malicious software to enter an otherwise protected environment.",
+      "topic": "Threats, Vulnerabilities, and Attacks",
+      "subtopic": "Describe threat vectors and sources",
+      "difficulty": "easy",
+      "source": "CompTIA Security+ SY0-801, Objective 2.3: Supply chain-based threat vectors"
+    },
+    {
+      "stem": "A privileged application verifies that a requested file is authorized for processing. Before the application opens the file, another process replaces it with a reference to a protected system file, causing the application to process unauthorized data. Which of the following vulnerabilities best describes this situation?",
+      "options": [
+        "Improper input validation",
+        "Unsafe exception handling",
+        "Insecure credential storage",
+        "Time-of-check to time-of-use race condition"
+      ],
+      "answer": "D",
+      "explanation": "A time-of-check to time-of-use race condition occurs when a resource changes between its security validation and its subsequent use. The original authorization decision becomes invalid because the application acts on a different resource from the one it examined.",
+      "topic": "Threats, Vulnerabilities, and Attacks",
+      "subtopic": "Explain types of vulnerabilities and attack surfaces",
+      "difficulty": "hard",
+      "source": "CompTIA Security+ SY0-801, Objective 2.4: Application vulnerabilities and race conditions"
+    },
+    {
+      "stem": "During an authentication log review, an analyst discovers unsuccessful login attempts against hundreds of employee accounts. Each account received only a small number of attempts, and the same commonly used passwords were observed across multiple accounts. Which of the following attacks is most consistent with these findings?",
+      "options": [
+        "Session replay",
+        "Password spraying",
+        "Credential interception",
+        "User enumeration"
+      ],
+      "answer": "B",
+      "explanation": "Password spraying involves attempting a small number of common passwords against many different accounts. The broad distribution of authentication failures distinguishes this activity from attacks that repeatedly attempt to guess the password of a single account.",
+      "topic": "Threats, Vulnerabilities, and Attacks",
+      "subtopic": "Given a scenario, analyze indicators of malicious activity",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 2.5: Credential attacks"
+    },
+    {
+      "stem": "An organization uses a large language model to summarize documents submitted by external customers. A submitted document contains instructions that cause the model to disregard its original task and attempt to disclose restricted information. Which of the following AI security threats does this scenario illustrate?",
+      "options": [
+        "Training data poisoning",
+        "Model hallucination",
+        "Indirect prompt injection",
+        "Algorithmic bias"
+      ],
+      "answer": "C",
+      "explanation": "Indirect prompt injection occurs when instructions embedded in externally supplied content influence an AI system's behavior. Unlike training data poisoning, this attack targets the model during operation rather than modifying the data used to train it.",
+      "topic": "Threats, Vulnerabilities, and Attacks",
+      "subtopic": "Summarize threats and vulnerabilities associated with artificial intelligence (AI) usage",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 2.6: AI threats and prompt injection"
+    },
+    {
+      "stem": "A healthcare organization migrates an application to a serverless cloud platform. Which of the following security responsibilities typically remains with the organization rather than being transferred to the cloud service provider?",
+      "options": [
+        "Patching the underlying hypervisor",
+        "Configuring application access permissions",
+        "Replacing failed physical storage devices",
+        "Maintaining the host operating system"
+      ],
+      "answer": "B",
+      "explanation": "In a serverless architecture, the provider manages the underlying infrastructure and execution environment. Customers remain responsible for their application code, data, and access configurations under the shared responsibility model.",
+      "topic": "Security Architecture",
+      "subtopic": "Compare and contrast security implications of different architecture models",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 3.1: Serverless architecture and security responsibilities"
+    },
+    {
+      "stem": "An organization is deploying an internet-facing web application that communicates with a database containing confidential customer information. Internet users must be able to access the web application, but they must not have direct access to the database. Which of the following architectural measures should the organization implement? (Choose TWO.)",
+      "options": [
+        "Place the web servers in a screened network subnet.",
+        "Publish the database service through the internet firewall.",
+        "Restrict inbound database connections to authorized web servers.",
+        "Place internet-facing servers and database servers in one unrestricted subnet."
+      ],
+      "answer": "AC",
+      "explanation": "A screened subnet provides an isolated security zone for publicly accessible systems. Restricting database connections to authorized web servers establishes an additional security boundary and prevents direct access from internet clients.",
+      "topic": "Security Architecture",
+      "subtopic": "Given a scenario, manage the security architecture to best protect the infrastructure",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 3.2: Device placement and security zones"
+    },
+    {
+      "stem": "A payment processing company replaces customers' payment card numbers with randomly generated substitute values. The original card numbers are maintained separately in a protected repository and retrieved only when required. Which of the following data protection techniques is being used?",
+      "options": [
+        "Data masking",
+        "Data hashing",
+        "Data filtering",
+        "Data tokenization"
+      ],
+      "answer": "D",
+      "explanation": "Tokenization replaces sensitive information with substitute identifiers that have no intrinsic sensitive value. The relationship between a token and its original value is maintained in a protected system, allowing authorized retrieval when necessary.",
+      "topic": "Security Architecture",
+      "subtopic": "Summarize concepts and strategies used to protect data",
+      "difficulty": "easy",
+      "source": "CompTIA Security+ SY0-801, Objective 3.3: Data tokenization"
+    },
+    {
+      "stem": "A business application has a recovery time objective of 60 minutes and a recovery point objective of 15 minutes. Testing shows that the current backup frequency is once every hour and that recovery takes 45 minutes. Which of the following alternatives would satisfy both recovery objectives under the stated conditions?",
+      "options": [
+        "Backups every 30 minutes with recovery in 20 minutes",
+        "Backups every 10 minutes with recovery in 50 minutes",
+        "Backups every 5 minutes with recovery in 90 minutes",
+        "Backups every 60 minutes with recovery in 10 minutes"
+      ],
+      "answer": "B",
+      "explanation": "The RPO establishes the maximum acceptable amount of data loss measured in time, while the RTO establishes the target duration for restoring service. Assuming successful and recoverable backups, a 10-minute backup interval meets the 15-minute RPO, and a 50-minute recovery duration meets the 60-minute RTO.",
+      "topic": "Security Architecture",
+      "subtopic": "Explain the importance of resilience and recovery in security architecture",
+      "difficulty": "hard",
+      "source": "CompTIA Security+ SY0-801, Objective 3.4: Recovery point and recovery time objectives"
+    },
+    {
+      "stem": "An organization has correctly configured SPF and DKIM for its legitimate outbound email services. However, fraudulent messages continue to impersonate the organization's domain in the visible From header while passing SPF using unrelated envelope-sender domains. Which of the following configurations would best address this issue?",
+      "options": [
+        "Implement DMARC with a reject policy.",
+        "Implement BIMI with an approved brand logo.",
+        "Require TLS for outbound SMTP connections.",
+        "Publish additional SPF records for internal hosts."
+      ],
+      "answer": "A",
+      "explanation": "DMARC evaluates whether an authenticated SPF or DKIM domain aligns with the domain in the visible From header. A reject policy requests that receiving mail systems reject messages that fail DMARC validation, helping prevent unauthorized impersonation of the organization's domain.",
+      "topic": "Security Operations",
+      "subtopic": "Given a scenario, apply mitigating controls, techniques, and solutions to secure the environment",
+      "difficulty": "hard",
+      "source": "CompTIA Security+ SY0-801, Objective 4.1: Email security and DMARC"
+    },
+    {
+      "stem": "A vulnerability management team receives confirmation that a security update has been installed on all affected servers. Which of the following actions should the team perform to verify that the identified vulnerability has been successfully remediated?",
+      "options": [
+        "Update the organization's risk appetite.",
+        "Archive the original vulnerability report.",
+        "Rescan the affected servers.",
+        "Increase the frequency of asset inventories."
+      ],
+      "answer": "C",
+      "explanation": "A follow-up vulnerability scan provides technical evidence that the remediation has addressed the identified weakness. Confirmation that a patch was installed does not necessarily establish that the vulnerability is no longer present.",
+      "topic": "Security Operations",
+      "subtopic": "Given a scenario, perform tasks associated with vulnerability management",
+      "difficulty": "easy",
+      "source": "CompTIA Security+ SY0-801, Objective 4.3: Remediation verification"
+    },
+    {
+      "stem": "A security operations center receives separate logs from directory servers, firewalls, cloud applications, and endpoint security agents. Analysts need a centralized platform that can correlate events across these sources and generate alerts when related suspicious activities occur. Which of the following solutions should the organization implement?",
+      "options": [
+        "Mobile device management",
+        "Network access control",
+        "Cloud security posture management",
+        "Security information and event management"
+      ],
+      "answer": "D",
+      "explanation": "A SIEM platform aggregates and analyzes security events from multiple sources to identify patterns that may not be apparent in individual logs. Event correlation enables analysts to detect related suspicious activities and investigate them from a centralized platform.",
+      "topic": "Security Operations",
+      "subtopic": "Explain security alerting and monitoring concepts and tools",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 4.4: SIEM and log aggregation"
+    },
+    {
+      "stem": "Database administrators occasionally require elevated permissions to perform maintenance. Management wants elevated privileges to be granted only after an approved request and automatically removed when the authorized maintenance period ends. Which of the following access management approaches best meets these requirements?",
+      "options": [
+        "Just-in-time access",
+        "Discretionary access control",
+        "Permanent role-based access",
+        "Mandatory access control"
+      ],
+      "answer": "A",
+      "explanation": "Just-in-time access provides privileged permissions when they are required and limits their duration. Automatically removing those permissions after the approved period reduces exposure associated with standing administrative privileges.",
+      "topic": "Security Operations",
+      "subtopic": "Given a scenario, apply concepts related to identity and access management",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 4.5: Just-in-time access"
+    },
+    {
+      "stem": "An incident response analyst is investigating a running workstation with suspected memory-resident malware. The analyst also needs to preserve the contents of unallocated disk space to investigate potential deleted files. Which of the following evidence collection methods should the analyst use? (Choose TWO.)",
+      "options": [
+        "Export the operating system event logs.",
+        "Acquire a full physical memory dump.",
+        "Create a forensic bit-level disk image.",
+        "Perform a logical backup of user directories."
+      ],
+      "answer": "BC",
+      "explanation": "A memory dump preserves volatile information, including running processes and potentially memory-resident malicious code. A forensic bit-level disk image captures allocated and unallocated disk space, which can contain remnants of deleted files unavailable through ordinary file backups. Volatile memory should generally be collected before less volatile disk evidence.",
+      "topic": "Security Operations",
+      "subtopic": "Given a scenario, use data, artifacts and sources to support a security investigation",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 4.8: Memory dumps and bit-level copies"
+    },
+    {
+      "stem": "A company wants to establish formal rules defining how employees may use corporate internet connections, email accounts, and computing equipment for personal and business activities. Which of the following governance documents should the company develop?",
+      "options": [
+        "Disaster recovery plan",
+        "Data retention policy",
+        "Acceptable use policy",
+        "Incident response procedure"
+      ],
+      "answer": "C",
+      "explanation": "An acceptable use policy defines permitted and prohibited activities involving organizational technology resources. It establishes employee responsibilities and provides a basis for enforcing appropriate use of corporate systems.",
+      "topic": "Security Program Management and Oversight",
+      "subtopic": "Explain the importance of governance, risk, and compliance artifacts",
+      "difficulty": "easy",
+      "source": "CompTIA Security+ SY0-801, Objective 5.1: Acceptable use policies"
+    },
+    {
+      "stem": "A risk assessment estimates that a security incident would result in a loss of $300,000 and occur once every four years. A proposed security control costs $15,000 annually and would reduce the incident frequency to once every ten years without changing the loss per incident. Which of the following is the expected net annual financial benefit of implementing the control?",
+      "options": [
+        "$30,000",
+        "$45,000",
+        "$60,000",
+        "$75,000"
+      ],
+      "answer": "A",
+      "explanation": "The original annualized loss expectancy is $300,000 multiplied by 0.25, or $75,000. After implementing the control, the annualized loss expectancy falls to $30,000. Subtracting the remaining expected loss and the $15,000 annual control cost from the original expected loss produces a net annual benefit of $30,000.",
+      "topic": "Security Program Management and Oversight",
+      "subtopic": "Explain the impact of risk management processes on the security of the organization",
+      "difficulty": "hard",
+      "source": "CompTIA Security+ SY0-801, Objective 5.2: Single loss expectancy, annualized rate of occurrence, and annualized loss expectancy"
+    },
+    {
+      "stem": "An organization is negotiating a contract with a third-party provider that will process confidential customer records. The organization requires the contractual ability to independently examine the provider's relevant security controls and supporting evidence during the agreement. Which of the following provisions should be included in the contract?",
+      "options": [
+        "A confidentiality clause",
+        "A service availability commitment",
+        "A limitation of liability clause",
+        "A right-to-audit clause"
+      ],
+      "answer": "D",
+      "explanation": "A right-to-audit clause establishes contractual permission to assess a vendor's compliance with agreed security requirements. It enables the customer to obtain assurance about the effectiveness of third-party controls rather than relying exclusively on the vendor's representations.",
+      "topic": "Security Program Management and Oversight",
+      "subtopic": "Explain the assessment and management processes associated with third-party risk",
+      "difficulty": "medium",
+      "source": "CompTIA Security+ SY0-801, Objective 5.3: Vendor monitoring and right to audit"
+    }
+  ]
+}
